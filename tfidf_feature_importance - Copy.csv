@@ -1,0 +1,46 @@
+Function,Rank,Feature,Coefficient
+Govern,1,cybersecurity,0.5769065340493686
+Govern,2,understood,0.4762062276641257
+Govern,3,risk management,0.4590264419486856
+Govern,4,risk,0.40144325463906133
+Govern,5,risks,0.3903166959520055
+Govern,6,organizational,0.38590117763134896
+Govern,7,management,0.3676310880690373
+Govern,8,cybersecurity risk,0.34487211002339274
+Govern,9,established,0.29907716092204284
+Govern,10,communicated,0.29401893540230745
+Govern,11,stakeholders,0.2615112677513777
+Govern,12,strategy,0.25663290007510187
+Govern,13,objectives,0.21663196420119155
+Govern,14,supply,0.21650683652337296
+Govern,15,parties,0.21022744798971563
+Identify,1,inventories,0.519305763043059
+Identify,2,identified,0.5064931463873352
+Identify,3,maintained,0.4689083872348469
+Identify,4,improvements identified,0.3358179523975484
+Identify,5,improvements,0.3358179523975484
+Identify,6,organization maintained,0.30920479944284585
+Identify,7,recorded,0.29254247463722194
+Identify,8,tracked,0.2795742647393905
+Identify,9,data,0.2793701958100476
+Identify,10,software services,0.2691263849573252
+Identify,11,systems,0.2691263849573252
+Identify,12,impact,0.26599942288961775
+Identify,13,plans,0.25080059009757116
+Identify,14,vulnerabilities,0.2464176436616849
+Identify,15,managed,0.24437809928361934
+Protect,1,protected,0.514710847851657
+Protect,2,availability,0.3829227454329155
+Protect,3,users services,0.3365817047558937
+Protect,4,users,0.3365817047558937
+Protect,5,services hardware,0.3365817047558937
+Protect,6,software,0.30766780025812696
+Protect,7,access,0.3019841888298839
+Protect,8,commensurate,0.2947680483012876
+Protect,9,commensurate risk,0.2947680483012876
+Protect,10,integrity availability,0.2626137528696906
+Protect,11,availability data,0.2626137528696906
+Protect,12,confidentiality,0.2626137528696906
+Protect,13,confidentiality integrity,0.2626137528696906
+Protect,14,integrity,0.2626137528696906
+Protect,15,unauthorized,0.2593117718778466

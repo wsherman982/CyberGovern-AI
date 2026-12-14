@@ -1,0 +1,24 @@
+Category,Artifact,Status,Size_KB
+Source Data,The NIST Cybersecurity Framework (CSF) 2.0.pdf,PASS,1477.98
+Source Data,nist_requirements.csv,PASS,9.59
+Trained Models,models/nist_logistic_regression.joblib,PASS,34.43
+Trained Models,nist_distilbert_model,PASS,262259.34
+Model Evaluation,nist_distilbert_comparison.csv,PASS,0.2
+Model Evaluation,results/model_comparison.csv,PASS,0.2
+Model Evaluation,results/verified_model_results.csv,PASS,0.3
+Error Analysis,results/logistic_regression_confusion_matrix.csv,PASS,0.08
+Error Analysis,results/logistic_regression_predictions.csv,PASS,4.15
+Error Analysis,results/logistic_regression_error_analysis.csv,PASS,0.77
+Feature Importance,results/tfidf_feature_importance.csv,PASS,1.93
+Synthetic Evaluation,results/external_evaluation_dataset.csv,PASS,1.69
+Synthetic Evaluation,results/external_evaluation_results.csv,PASS,3.11
+Synthetic Evaluation,results/external_evaluation_errors.csv,PASS,0.53
+Synthetic Evaluation,results/model_generalization_comparison.csv,PASS,0.18
+Research Visualizations,figures/logistic_regression_confusion_matrix.png,PASS,84.81
+Research Visualizations,figures/tfidf_features_govern.png,PASS,127.22
+Research Visualizations,figures/tfidf_features_identify.png,PASS,127.02
+Research Visualizations,figures/tfidf_features_protect.png,PASS,130.2
+Research Visualizations,figures/model_generalization_comparison.png,PASS,113.75
+Application and Documentation,app.py,PASS,16.67
+Application and Documentation,README.md,PASS,7.42
+Application and Documentation,requirements.txt,PASS,0.34

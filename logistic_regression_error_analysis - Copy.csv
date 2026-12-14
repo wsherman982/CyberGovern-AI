@@ -1,0 +1,4 @@
+nist_id,requirement_text,actual_function,predicted_function,confidence,probability_Govern,probability_Identify,probability_Protect,correct
+ID.RA-08,"Processes for receiving, analyzing, and responding to vulnerability disclosures are established",Identify,Govern,0.4039323576169256,0.4039323576169256,0.31113514504396234,0.28493249733911213,False
+ID.RA-05,"Threats, vulnerabilities, likelihoods, and impacts are used to understand inherent risk and inform risk response prioritization",Identify,Govern,0.36875515157872046,0.36875515157872046,0.36120340374543913,0.2700414446758403,False
+PR.IR-03,Mechanisms are implemented to achieve resilience requirements in normal and adverse situations,Protect,Govern,0.3967654344228832,0.3967654344228832,0.29908163638060015,0.3041529291965166,False

@@ -1,0 +1,16 @@
+requirement_id,requirement_text,expected_function
+EXT-GV-01,Executive leadership establishes cybersecurity policies and communicates organizational risk tolerance.,Govern
+EXT-GV-02,Responsibilities for cybersecurity oversight are assigned to appropriate organizational stakeholders.,Govern
+EXT-GV-03,Management reviews compliance obligations and approves the organization's cybersecurity strategy.,Govern
+EXT-GV-04,A steering committee evaluates cybersecurity priorities and allocates resources across business units.,Govern
+EXT-GV-05,Third-party cybersecurity responsibilities are documented within supplier agreements.,Govern
+EXT-ID-01,An inventory of enterprise hardware and software assets is maintained and regularly updated.,Identify
+EXT-ID-02,Security teams identify vulnerabilities within enterprise applications and supporting infrastructure.,Identify
+EXT-ID-03,Potential threats and their business impacts are assessed to understand organizational exposure.,Identify
+EXT-ID-04,Critical information systems are cataloged according to their operational importance.,Identify
+EXT-ID-05,Lessons learned from cybersecurity assessments are recorded to identify improvement opportunities.,Identify
+EXT-PR-01,Multi-factor authentication is required before users can access sensitive enterprise applications.,Protect
+EXT-PR-02,Confidential information is encrypted during storage and transmission.,Protect
+EXT-PR-03,Access permissions are restricted according to employee responsibilities.,Protect
+EXT-PR-04,Employees receive cybersecurity awareness training to reduce exposure to phishing attacks.,Protect
+EXT-PR-05,System backups and redundancy mechanisms are implemented to maintain service availability.,Protect

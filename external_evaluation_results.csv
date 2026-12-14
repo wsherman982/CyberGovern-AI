@@ -1,0 +1,16 @@
+requirement_id,requirement_text,expected_function,predicted_function,confidence,probability_Govern,probability_Identify,probability_Protect,correct
+EXT-GV-01,Executive leadership establishes cybersecurity policies and communicates organizational risk tolerance.,Govern,Govern,0.5123643615222178,0.5123643615222178,0.2412465750699137,0.24638906340786854,True
+EXT-GV-02,Responsibilities for cybersecurity oversight are assigned to appropriate organizational stakeholders.,Govern,Govern,0.5304813558092861,0.5304813558092861,0.23232044346007785,0.237198200730636,True
+EXT-GV-03,Management reviews compliance obligations and approves the organization's cybersecurity strategy.,Govern,Govern,0.4848639576956343,0.4848639576956343,0.25300057424796135,0.2621354680564044,True
+EXT-GV-04,A steering committee evaluates cybersecurity priorities and allocates resources across business units.,Govern,Govern,0.4242483964751185,0.4242483964751185,0.303297460892162,0.2724541426327194,True
+EXT-GV-05,Third-party cybersecurity responsibilities are documented within supplier agreements.,Govern,Govern,0.45736410596751365,0.45736410596751365,0.26798158076839873,0.27465431326408773,True
+EXT-ID-01,An inventory of enterprise hardware and software assets is maintained and regularly updated.,Identify,Identify,0.40880895270580186,0.23113937236110668,0.40880895270580186,0.3600516749330916,True
+EXT-ID-02,Security teams identify vulnerabilities within enterprise applications and supporting infrastructure.,Identify,Identify,0.3610505186553756,0.3442049338055082,0.3610505186553756,0.2947445475391161,True
+EXT-ID-03,Potential threats and their business impacts are assessed to understand organizational exposure.,Identify,Identify,0.3934064474095776,0.3280555043014264,0.3934064474095776,0.27853804828899614,True
+EXT-ID-04,Critical information systems are cataloged according to their operational importance.,Identify,Identify,0.45191802920346164,0.2805775841194075,0.45191802920346164,0.26750438667713083,True
+EXT-ID-05,Lessons learned from cybersecurity assessments are recorded to identify improvement opportunities.,Identify,Govern,0.39230958794154924,0.39230958794154924,0.3358522447534701,0.2718381673049806,False
+EXT-PR-01,Multi-factor authentication is required before users can access sensitive enterprise applications.,Protect,Protect,0.45376557140939444,0.2888491934157558,0.25738523517484974,0.45376557140939444,True
+EXT-PR-02,Confidential information is encrypted during storage and transmission.,Protect,Identify,0.38016187934542534,0.3062297495058167,0.38016187934542534,0.31360837114875795,False
+EXT-PR-03,Access permissions are restricted according to employee responsibilities.,Protect,Protect,0.41204218987731284,0.3084060649214018,0.2795517452012853,0.41204218987731284,True
+EXT-PR-04,Employees receive cybersecurity awareness training to reduce exposure to phishing attacks.,Protect,Protect,0.3636548606050433,0.35533963905844523,0.2810055003365115,0.3636548606050433,True
+EXT-PR-05,System backups and redundancy mechanisms are implemented to maintain service availability.,Protect,Protect,0.4133013810213385,0.3060427253983927,0.2806558935802688,0.4133013810213385,True
